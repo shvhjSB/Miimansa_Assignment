@@ -1,0 +1,58 @@
+[
+  {
+    "drug_name": "Amoxicillin",
+    "adverse_event": "generalized urticaria, facial angioedema, difficulty breathing (anaphylactic reaction)",
+    "severity": "severe",
+    "onset_timing": "30 minutes after first dose",
+    "action_taken": "permanently discontinued",
+    "outcome": "resolved",
+    "causality": "definite",
+    "evidence": "he developed generalized urticaria, facial angioedema, and difficulty breathing consistent with an anaphylactic reaction.",
+    "naranjo_score": 4,
+    "meddra_term": "Anaphylactic reaction",
+    "fda_flag": true,
+    "confidence": 0.95
+  },
+  {
+    "drug_name": "Lisinopril",
+    "adverse_event": "persistent dry cough",
+    "severity": "mild",
+    "onset_timing": "past 6 months",
+    "action_taken": "plan to switch to Losartan",
+    "outcome": "ongoing",
+    "causality": "probable",
+    "evidence": "ACE inhibitor\u2013induced cough is suspected.",
+    "naranjo_score": 1,
+    "meddra_term": "Dry cough",
+    "fda_flag": false,
+    "confidence": 0.85
+  },
+  {
+    "drug_name": "Metformin",
+    "adverse_event": "significant nausea and diarrhea",
+    "severity": "mild",
+    "onset_timing": "since starting the medication",
+    "action_taken": "continue current dose",
+    "outcome": "ongoing",
+    "causality": "definite",
+    "evidence": "These GI side effects are common and expected with Metformin initiation.",
+    "naranjo_score": 1,
+    "meddra_term": "Nausea",
+    "fda_flag": false,
+    "confidence": 0.95
+  },
+  {
+    "drug_name": "Atorvastatin",
+    "adverse_event": "elevated ALT (3x ULN)",
+    "severity": "moderate",
+    "onset_timing": "recent labs show",
+    "action_taken": "held pending further workup",
+    "outcome": "pending",
+    "causality": "possible",
+    "evidence": "While statin-induced hepatotoxicity cannot be ruled out.",
+    "naranjo_score": 0,
+    "meddra_term": "Hepatotoxicity",
+    "fda_flag": false,
+    "confidence": 0.7
+  }
+]
